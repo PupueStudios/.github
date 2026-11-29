@@ -3,3 +3,16 @@
 A two person porting porting team that does literally everything and anything!
 
 ![konata](../img/konatawoah.gif)
+
+# Our current projects are:
+
+PSVita
+
+- Mario Kart DS Vita
+- Sonic R Vita
+- Red Viper Vita
+- Sonic CD Redux Vita
+- Paratopic Vita
+- ViTube Music
+- 60 Seconds! Vita
+- Sally Face Vita
