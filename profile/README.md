@@ -4,9 +4,9 @@ A two person porting porting team that does literally everything and anything!
 
 ![konata](../img/konatawoah.gif)
 
-# Our current projects are:
+## Our current projects are:
 
-PSVita
+### PSVita
 
 - Mario Kart DS Vita
 - Sonic R Vita
