@@ -16,3 +16,7 @@ A two person porting porting team that does literally everything and anything!
 - ViTube Music
 - 60 Seconds! Vita
 - Sally Face Vita
+
+### Wii
+
+- FunkinCpp Wii
