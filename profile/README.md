@@ -8,6 +8,7 @@ A two person porting porting team that does literally everything and anything!
 
 ### PSVita
 
+- Dayshift at Freddy's 1, 2 & 3 Vita
 - Mario Kart DS Vita
 - Sonic R Vita
 - Red Viper Vita
