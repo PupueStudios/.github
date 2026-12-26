@@ -8,6 +8,7 @@ A two person porting porting team that does literally everything and anything!
 
 ### PSVita
 
+- New Super Mario Bros U Deluxe Vita
 - Dayshift at Freddy's 1, 2 & 3 Vita
 - Mario Kart DS Vita
 - Sonic R Vita
